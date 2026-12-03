@@ -1,0 +1,11 @@
+{
+	"id": "bases-asset-inventory",
+	"name": "Bases Asset Inventory",
+	"version": "1.0.0",
+	"minAppVersion": "1.13.4",
+	"description": "Catalog hardware devices, software licenses, owners, and warranty dates across Bases files.",
+	"author": "Michael Lip",
+	"authorUrl": "https://github.com/theluckystrike",
+	"fundingUrl": "https://github.com/sponsors/theluckystrike/sponsorships?tier_id=690565",
+	"isDesktopOnly": false
+}
